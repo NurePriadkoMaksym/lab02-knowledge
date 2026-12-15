@@ -2,10 +2,10 @@
   "k": 4,
   "n_in_base": 16,
   "n_out_of_base": 4,
-  "hit_at_k": 1.0,
-  "mrr": 0.969,
+  "hit_at_k": 0.938,
+  "mrr": 0.906,
   "max_in_base_relevant_distance": 0.3133,
-  "in_base_without_relevant_in_top10": 0,
+  "in_base_without_relevant_in_top10": 1,
   "min_out_of_base_distance": 0.3378,
   "rows": [
     {
@@ -39,9 +39,9 @@
         "Доменна модель Tasky",
         "Канбан-дошка і статуси завдань"
       ],
-      "top1_distance": 0.1864,
+      "top1_distance": 0.1879,
       "rank": 1,
-      "relevant_distance": 0.1864,
+      "relevant_distance": 0.1879,
       "hit": true
     },
     {
@@ -111,8 +111,8 @@
       "top": [
         "Аналоги Trello і Jira",
         "Нефункціональні вимоги",
-        "Цільова аудиторія і монетизація",
-        "Аналоги Trello і Jira"
+        "Аналоги Trello і Jira",
+        "Проблеми невеликих команд"
       ],
       "top1_distance": 0.2326,
       "rank": 1,
@@ -235,15 +235,15 @@
         "Цільова аудиторія і монетизація"
       ],
       "top": [
-        "Цільова аудиторія і монетизація",
-        "Цільова аудиторія і монетизація",
         "Нефункціональні вимоги",
-        "Функціональні вимоги"
+        "Функціональні вимоги",
+        "Функціональні вимоги",
+        "Аналоги Asana і GitHub Projects"
       ],
-      "top1_distance": 0.3106,
-      "rank": 1,
-      "relevant_distance": 0.3106,
-      "hit": true
+      "top1_distance": 0.3466,
+      "rank": null,
+      "relevant_distance": null,
+      "hit": false
     },
     {
       "id": "q14",
@@ -386,73 +386,73 @@
     },
     {
       "threshold": 0.325,
-      "in_base_answered": 16,
-      "in_base_not_found": 0,
+      "in_base_answered": 15,
+      "in_base_not_found": 1,
       "false_accepts": 0
     },
     {
       "threshold": 0.35,
-      "in_base_answered": 16,
+      "in_base_answered": 15,
       "in_base_not_found": 0,
       "false_accepts": 1
     },
     {
       "threshold": 0.375,
-      "in_base_answered": 16,
+      "in_base_answered": 15,
       "in_base_not_found": 0,
       "false_accepts": 1
     },
     {
       "threshold": 0.4,
-      "in_base_answered": 16,
+      "in_base_answered": 15,
       "in_base_not_found": 0,
       "false_accepts": 1
     },
     {
       "threshold": 0.425,
-      "in_base_answered": 16,
+      "in_base_answered": 15,
       "in_base_not_found": 0,
       "false_accepts": 2
     },
     {
       "threshold": 0.45,
-      "in_base_answered": 16,
+      "in_base_answered": 15,
       "in_base_not_found": 0,
       "false_accepts": 3
     },
     {
       "threshold": 0.475,
-      "in_base_answered": 16,
+      "in_base_answered": 15,
       "in_base_not_found": 0,
       "false_accepts": 3
     },
     {
       "threshold": 0.5,
-      "in_base_answered": 16,
+      "in_base_answered": 15,
       "in_base_not_found": 0,
       "false_accepts": 4
     },
     {
       "threshold": 0.525,
-      "in_base_answered": 16,
+      "in_base_answered": 15,
       "in_base_not_found": 0,
       "false_accepts": 4
     },
     {
       "threshold": 0.55,
-      "in_base_answered": 16,
+      "in_base_answered": 15,
       "in_base_not_found": 0,
       "false_accepts": 4
     },
     {
       "threshold": 0.575,
-      "in_base_answered": 16,
+      "in_base_answered": 15,
       "in_base_not_found": 0,
       "false_accepts": 4
     },
     {
       "threshold": 0.6,
-      "in_base_answered": 16,
+      "in_base_answered": 15,
       "in_base_not_found": 0,
       "false_accepts": 4
     }
