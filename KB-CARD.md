@@ -6,7 +6,7 @@
 - Дата: 15.12.2026
 - Автор: Прядко Максим Андрійович, група ПЗПІ-23-4, e-mail maksym.priadko@nure.ua
 - Ліцензія нотаток: CC BY 4.0; ліцензія коду: MIT
-- Посилання на архіви: <сховище: kb-vault.zip>, <репозиторій: https://github.com/NurePriadkoMaksym/lab02-knowledge>
+- Посилання на архіви: https://drive.google.com/file/d/1L_CqfIbsaIV-JaDTnXitlcjD-MnryoOp/view?usp=sharing, https://drive.google.com/file/d/11WO99EsA8vrYxMo9bMkFQ-eQGI6NGjjF/view?usp=sharing
 
 ## 2. Призначення
 - Предметна область: програмна система керування завданнями команди (Tasky): аналіз аналогів, вимоги, архітектура, прийняті програмні рішення.
