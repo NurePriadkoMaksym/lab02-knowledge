@@ -1,0 +1,21 @@
+$ CHROMA_HOST=localhost uv run python -m kb.indexer
+vault: D:\LLM\kb-vault
+collection: tasky_kb (gemini-embedding-001/768, cosine)
+  notes_total: 24
+  added: 0
+  updated: 0
+  unchanged: 24
+  deleted: 0
+  chunks_added: 0
+  chunks_deleted: 0
+  embed_calls_texts: 0
+  chunks_in_collection: 87
+  seconds: 0.07
+
+$ CHROMA_HOST=localhost uv run python -c "...search_knowledge(...)"
+FastAPI
+<fragment id="1" source="[[Ролі в команді#Ключові правила]]" distance="0.249" tags="requirements,roles,security">
+- Автор команди автоматично стає власником (Owner), тож у кожної команди є хоча б один відповідальний.
+- У команді завжди має лишатися щонайменше один власник: зняти роль або видалити останнього Owner не можна (помилка `last_owner`, HTTP 409).
+- Видалити завдання може лише менеджер або
+NOT_FOUND: no fragments closer than KB_MAX_DISTANCE=0.325 for query 'рецепт борщу' (best distance 0.442).

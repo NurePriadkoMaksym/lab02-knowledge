@@ -1,0 +1,42 @@
+{
+  "mode": "agent",
+  "goal": "Як налаштувати WIP-ліміти для колонок канбан-дошки в Tasky?",
+  "stop_reason": "finish",
+  "steps": 3,
+  "llm_calls": 3,
+  "embedding_calls": 2,
+  "final_answer": "У поточній документації Tasky не вказано інформації про підтримку або налаштування WIP-лімітів (Work-in-Progress limits) для колонок канбан-дошки [[Канбан-дошка і статуси завдань]].",
+  "trace": [
+    {
+      "step": 1,
+      "action": "search_knowledge",
+      "arguments": {
+        "query": "WIP-ліміти канбан дошка",
+        "tag": "kanban"
+      },
+      "decision_summary": "Починаю пошук інформації про налаштування WIP-лімітів у канбан-дошці Tasky.",
+      "observation": "<fragment id=\"1\" source=\"[[Канбан-дошка і статуси завдань#Пошук і фільтри]]\" distance=\"0.295\" tags=\"decisions,kanban,tasks\">\nСписок завдань проєкту підтримує пошук за підрядком у назві або описі, фільтри за статусом, виконавцем і діапазоном дедлайну, пагінацію (до 100 на сторінку). Порядок: статус, потім пріоритет за спаданням, потім дедлайн. Подальший розвиток сортування — [[Пріоритизація завдань]]. Ідея дошки походить з [[Аналоги Trello і Jira]].\n</fragment>\n<fragment id=\"2\" source=\"[[Канбан-дошка і статуси завдань#Початковий проєкт]]\" distance=\"0.296\" tags=\"decisions,kanban,tasks\">\nПід час створення команди система одразу створює для неї початковий проєкт із чотирма колонками, щоб користувач міг одразу працювати із завданнями:\n| Колонка | Позиція | Статус (`MappedStatus`) |\n|---|---|---|\n| Backlog | 0 | Todo |\n| In Progress | 1 | InProgress |\n| Review | 2 | InProgress |\n| Done | 3 | Done |\n\nПізніше можна додати колонку (`POST api/projects/{projectId}/columns`).\n</fragment>\n<fragment id=\"3\" source=\"[[Канбан-дошка і статуси завдань#Пріоритети і картка]]\" distance=\"0.299\" tags=\"decisions,kanban,tasks\">\nПріоритет — `Low`, `Medium` (за замовчуванням), `High`, `Critical`. Картка на дошці показує мінімум: назву, пріоритет із кольоровим індикатором, дедлайн і виконавців. Повна інформація (опис, коментарі, мітки, вкладення) — на окремій сторінці деталей ([[Клієнтська частина React]]).\n</fragment>",
+      "seconds": 1.59
+    },
+    {
+      "step": 2,
+      "action": "search_knowledge",
+      "arguments": {
+        "query": "WIP-ліміти"
+      },
+      "decision_summary": "Шукаю інформацію про WIP-ліміти, оскільки попередня пошукова видача не містила згадок про них.",
+      "observation": "<fragment id=\"1\" source=\"[[Доменна модель Tasky#Переліки]]\" distance=\"0.323\" tags=\"architecture,domain-model\">\n`WorkItemPriority`: Low, Medium, High, Critical. `WorkItemStatus`: Todo, InProgress, Done, Cancelled. Як вони відображаються на дошці — у [[Канбан-дошка і статуси завдань]]. Фізичне втілення — у [[Структура бази даних]].\n</fragment>",
+      "seconds": 1.63
+    },
+    {
+      "step": 3,
+      "action": "finish",
+      "arguments": {
+        "answer": "У поточній документації Tasky не вказано інформації про підтримку або налаштування WIP-лімітів (Work-in-Progress limits) для колонок канбан-дошки [[Канбан-дошка і статуси завдань]]."
+      },
+      "decision_summary": "У базі знань відсутня інформація про функціонал WIP-лімітів.",
+      "observation": null,
+      "seconds": 1.19
+    }
+  ]
+}

@@ -1,0 +1,460 @@
+{
+  "k": 4,
+  "n_in_base": 16,
+  "n_out_of_base": 4,
+  "hit_at_k": 1.0,
+  "mrr": 0.969,
+  "max_in_base_relevant_distance": 0.3133,
+  "in_base_without_relevant_in_top10": 0,
+  "min_out_of_base_distance": 0.3378,
+  "rows": [
+    {
+      "id": "q01",
+      "query": "Скільки часу діє токен доступу і як його оновлюють?",
+      "in_base": true,
+      "expected": [
+        "JWT і refresh token"
+      ],
+      "top": [
+        "JWT і refresh token",
+        "JWT і refresh token",
+        "JWT і refresh token",
+        "Клієнтська частина React"
+      ],
+      "top1_distance": 0.252,
+      "rank": 1,
+      "relevant_distance": 0.252,
+      "hit": true
+    },
+    {
+      "id": "q02",
+      "query": "Які колонки з'являються на дошці щойно створеного проєкту?",
+      "in_base": true,
+      "expected": [
+        "Канбан-дошка і статуси завдань"
+      ],
+      "top": [
+        "Канбан-дошка і статуси завдань",
+        "Канбан-дошка і статуси завдань",
+        "Доменна модель Tasky",
+        "Канбан-дошка і статуси завдань"
+      ],
+      "top1_distance": 0.1864,
+      "rank": 1,
+      "relevant_distance": 0.1864,
+      "hit": true
+    },
+    {
+      "id": "q03",
+      "query": "Хто має право видаляти завдання?",
+      "in_base": true,
+      "expected": [
+        "Ролі в команді",
+        "Перевірка прав доступу",
+        "Soft delete у Tasky"
+      ],
+      "top": [
+        "Ролі в команді",
+        "Перевірка прав доступу",
+        "Тест-кейси Tasky",
+        "Розбіжності документації і коду"
+      ],
+      "top1_distance": 0.2423,
+      "rank": 1,
+      "relevant_distance": 0.2423,
+      "hit": true
+    },
+    {
+      "id": "q04",
+      "query": "Чому записи не стираються з бази фізично?",
+      "in_base": true,
+      "expected": [
+        "Soft delete у Tasky"
+      ],
+      "top": [
+        "Структура бази даних",
+        "Soft delete у Tasky",
+        "Soft delete у Tasky",
+        "Soft delete у Tasky"
+      ],
+      "top1_distance": 0.2724,
+      "rank": 2,
+      "relevant_distance": 0.302,
+      "hit": true
+    },
+    {
+      "id": "q05",
+      "query": "На які проєкти поділено серверне рішення і як вони залежать один від одного?",
+      "in_base": true,
+      "expected": [
+        "Шарова архітектура бекенду"
+      ],
+      "top": [
+        "Шарова архітектура бекенду",
+        "Вибір технологій",
+        "Нефункціональні вимоги",
+        "Розгортання і локальний запуск"
+      ],
+      "top1_distance": 0.2337,
+      "rank": 1,
+      "relevant_distance": 0.2337,
+      "hit": true
+    },
+    {
+      "id": "q06",
+      "query": "Чим Jira незручна для невеликої студентської команди?",
+      "in_base": true,
+      "expected": [
+        "Аналоги Trello і Jira",
+        "Порівняння аналогів і позиціонування Tasky"
+      ],
+      "top": [
+        "Аналоги Trello і Jira",
+        "Нефункціональні вимоги",
+        "Цільова аудиторія і монетизація",
+        "Аналоги Trello і Jira"
+      ],
+      "top1_distance": 0.2326,
+      "rank": 1,
+      "relevant_distance": 0.2326,
+      "hit": true
+    },
+    {
+      "id": "q07",
+      "query": "Що станеться, якщо запросити людину, яка вже є в команді?",
+      "in_base": true,
+      "expected": [
+        "Запрошення до команди"
+      ],
+      "top": [
+        "Запрошення до команди",
+        "Запрошення до команди",
+        "Розбіжності документації і коду",
+        "Запрошення до команди"
+      ],
+      "top1_distance": 0.2578,
+      "rank": 1,
+      "relevant_distance": 0.2578,
+      "hit": true
+    },
+    {
+      "id": "q08",
+      "query": "Які організаційні проблеми малих команд розв'язує система?",
+      "in_base": true,
+      "expected": [
+        "Проблеми невеликих команд"
+      ],
+      "top": [
+        "Проблеми невеликих команд",
+        "Проблеми невеликих команд",
+        "Проблеми невеликих команд",
+        "Функціональні вимоги"
+      ],
+      "top1_distance": 0.2222,
+      "rank": 1,
+      "relevant_distance": 0.2222,
+      "hit": true
+    },
+    {
+      "id": "q09",
+      "query": "Яка формула оцінки важливості завдання пропонується?",
+      "in_base": true,
+      "expected": [
+        "Пріоритизація завдань"
+      ],
+      "top": [
+        "Пріоритизація завдань",
+        "Пріоритизація завдань",
+        "Пріоритизація завдань",
+        "Канбан-дошка і статуси завдань"
+      ],
+      "top1_distance": 0.2081,
+      "rank": 1,
+      "relevant_distance": 0.2081,
+      "hit": true
+    },
+    {
+      "id": "q10",
+      "query": "Де реалізація суперечить пояснювальній записці?",
+      "in_base": true,
+      "expected": [
+        "Розбіжності документації і коду"
+      ],
+      "top": [
+        "Розбіжності документації і коду",
+        "Розбіжності документації і коду",
+        "Розбіжності документації і коду",
+        "Розбіжності документації і коду"
+      ],
+      "top1_distance": 0.2301,
+      "rank": 1,
+      "relevant_distance": 0.2301,
+      "hit": true
+    },
+    {
+      "id": "q11",
+      "query": "На якому порту працює dev-сервер клієнта і куди він перенаправляє запити до API?",
+      "in_base": true,
+      "expected": [
+        "Клієнтська частина React"
+      ],
+      "top": [
+        "Клієнтська частина React",
+        "Клієнтська частина React",
+        "Розгортання і локальний запуск",
+        "REST API Tasky"
+      ],
+      "top1_distance": 0.1957,
+      "rank": 1,
+      "relevant_distance": 0.1957,
+      "hit": true
+    },
+    {
+      "id": "q12",
+      "query": "Які обмеження довжини назви та опису завдання?",
+      "in_base": true,
+      "expected": [
+        "REST API Tasky"
+      ],
+      "top": [
+        "REST API Tasky",
+        "Структура бази даних",
+        "Функціональні вимоги",
+        "Проблеми невеликих команд"
+      ],
+      "top1_distance": 0.3133,
+      "rank": 1,
+      "relevant_distance": 0.3133,
+      "hit": true
+    },
+    {
+      "id": "q13",
+      "query": "Кому корисна система і як на ній можна заробляти?",
+      "in_base": true,
+      "expected": [
+        "Цільова аудиторія і монетизація"
+      ],
+      "top": [
+        "Цільова аудиторія і монетизація",
+        "Цільова аудиторія і монетизація",
+        "Нефункціональні вимоги",
+        "Функціональні вимоги"
+      ],
+      "top1_distance": 0.3106,
+      "rank": 1,
+      "relevant_distance": 0.3106,
+      "hit": true
+    },
+    {
+      "id": "q14",
+      "query": "Які негативні сценарії перевірялися під час тестування?",
+      "in_base": true,
+      "expected": [
+        "Тест-кейси Tasky"
+      ],
+      "top": [
+        "Тест-кейси Tasky",
+        "Тест-кейси Tasky",
+        "Перевірка прав доступу",
+        "Тест-кейси Tasky"
+      ],
+      "top1_distance": 0.242,
+      "rank": 1,
+      "relevant_distance": 0.242,
+      "hit": true
+    },
+    {
+      "id": "q15",
+      "query": "Чому для зберігання даних обрано Entity Framework Core і SQL Server?",
+      "in_base": true,
+      "expected": [
+        "Вибір технологій",
+        "Структура бази даних"
+      ],
+      "top": [
+        "Структура бази даних",
+        "Вибір технологій",
+        "Нефункціональні вимоги",
+        "Нефункціональні вимоги"
+      ],
+      "top1_distance": 0.2429,
+      "rank": 1,
+      "relevant_distance": 0.2429,
+      "hit": true
+    },
+    {
+      "id": "q16",
+      "query": "Що треба налаштувати для розгортання в production?",
+      "in_base": true,
+      "expected": [
+        "Розгортання і локальний запуск"
+      ],
+      "top": [
+        "Розгортання і локальний запуск",
+        "Розгортання і локальний запуск",
+        "Розгортання і локальний запуск",
+        "Клієнтська частина React"
+      ],
+      "top1_distance": 0.2268,
+      "rank": 1,
+      "relevant_distance": 0.2268,
+      "hit": true
+    },
+    {
+      "id": "o01",
+      "query": "Як налаштувати Kubernetes Ingress для мікросервісів?",
+      "in_base": false,
+      "expected": [],
+      "top": [
+        "Розгортання і локальний запуск",
+        "Клієнтська частина React",
+        "Шарова архітектура бекенду",
+        "Шарова архітектура бекенду"
+      ],
+      "top1_distance": 0.4192,
+      "rank": null,
+      "relevant_distance": null,
+      "hit": false
+    },
+    {
+      "id": "o02",
+      "query": "Який рецепт класичного українського борщу?",
+      "in_base": false,
+      "expected": [],
+      "top": [
+        "Клієнтська частина React",
+        "Клієнтська частина React",
+        "Функціональні вимоги",
+        "Тест-кейси Tasky"
+      ],
+      "top1_distance": 0.4818,
+      "rank": null,
+      "relevant_distance": null,
+      "hit": false
+    },
+    {
+      "id": "o03",
+      "query": "Як у Tasky рахуються story points і швидкість спринту?",
+      "in_base": false,
+      "expected": [],
+      "top": [
+        "Аналоги Trello і Jira",
+        "Предметна область керування завданнями",
+        "Проблеми невеликих команд",
+        "Тест-кейси Tasky"
+      ],
+      "top1_distance": 0.3378,
+      "rank": null,
+      "relevant_distance": null,
+      "hit": false
+    },
+    {
+      "id": "o04",
+      "query": "Як працює збирач сміття в JVM?",
+      "in_base": false,
+      "expected": [],
+      "top": [
+        "JWT і refresh token",
+        "Структура бази даних",
+        "Soft delete у Tasky",
+        "Soft delete у Tasky"
+      ],
+      "top1_distance": 0.4346,
+      "rank": null,
+      "relevant_distance": null,
+      "hit": false
+    }
+  ],
+  "calibration": [
+    {
+      "threshold": 0.25,
+      "in_base_answered": 11,
+      "in_base_not_found": 5,
+      "false_accepts": 0
+    },
+    {
+      "threshold": 0.275,
+      "in_base_answered": 13,
+      "in_base_not_found": 2,
+      "false_accepts": 0
+    },
+    {
+      "threshold": 0.3,
+      "in_base_answered": 13,
+      "in_base_not_found": 2,
+      "false_accepts": 0
+    },
+    {
+      "threshold": 0.325,
+      "in_base_answered": 16,
+      "in_base_not_found": 0,
+      "false_accepts": 0
+    },
+    {
+      "threshold": 0.35,
+      "in_base_answered": 16,
+      "in_base_not_found": 0,
+      "false_accepts": 1
+    },
+    {
+      "threshold": 0.375,
+      "in_base_answered": 16,
+      "in_base_not_found": 0,
+      "false_accepts": 1
+    },
+    {
+      "threshold": 0.4,
+      "in_base_answered": 16,
+      "in_base_not_found": 0,
+      "false_accepts": 1
+    },
+    {
+      "threshold": 0.425,
+      "in_base_answered": 16,
+      "in_base_not_found": 0,
+      "false_accepts": 2
+    },
+    {
+      "threshold": 0.45,
+      "in_base_answered": 16,
+      "in_base_not_found": 0,
+      "false_accepts": 3
+    },
+    {
+      "threshold": 0.475,
+      "in_base_answered": 16,
+      "in_base_not_found": 0,
+      "false_accepts": 3
+    },
+    {
+      "threshold": 0.5,
+      "in_base_answered": 16,
+      "in_base_not_found": 0,
+      "false_accepts": 4
+    },
+    {
+      "threshold": 0.525,
+      "in_base_answered": 16,
+      "in_base_not_found": 0,
+      "false_accepts": 4
+    },
+    {
+      "threshold": 0.55,
+      "in_base_answered": 16,
+      "in_base_not_found": 0,
+      "false_accepts": 4
+    },
+    {
+      "threshold": 0.575,
+      "in_base_answered": 16,
+      "in_base_not_found": 0,
+      "false_accepts": 4
+    },
+    {
+      "threshold": 0.6,
+      "in_base_answered": 16,
+      "in_base_not_found": 0,
+      "false_accepts": 4
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+### Запуск 1: первинний (колекцію перебудовано з нуля)
+$ uv run python -m kb.indexer --rebuild
+vault: D:\LLM\kb-vault
+collection: tasky_kb (gemini-embedding-001/768, cosine)
+  notes_total: 24
+  added: 24
+  updated: 0
+  unchanged: 0
+  deleted: 0
+  chunks_added: 87
+  chunks_deleted: 0
+  embed_calls_texts: 87
+  chunks_in_collection: 87
+  seconds: 42.2
+
+### Запуск 2: повторний без змін
+$ uv run python -m kb.indexer 
+vault: D:\LLM\kb-vault
+collection: tasky_kb (gemini-embedding-001/768, cosine)
+  notes_total: 24
+  added: 0
+  updated: 0
+  unchanged: 24
+  deleted: 0
+  chunks_added: 0
+  chunks_deleted: 0
+  embed_calls_texts: 0
+  chunks_in_collection: 87
+  seconds: 0.06
+
+### Запуск 3: після редагування нотаток «Пріоритизація завдань» і «Канбан-дошка і статуси завдань»
+$ uv run python -m kb.indexer 
+vault: D:\LLM\kb-vault
+collection: tasky_kb (gemini-embedding-001/768, cosine)
+  notes_total: 24
+  added: 0
+  updated: 2
+  unchanged: 22
+  deleted: 0
+  chunks_added: 7
+  chunks_deleted: 7
+  embed_calls_texts: 7
+  chunks_in_collection: 87
+  seconds: 2.03
+
+### Запуск 4: після видалення нотатки «Цільова аудиторія і монетизація»
+$ uv run python -m kb.indexer 
+vault: D:\LLM\kb-vault
+collection: tasky_kb (gemini-embedding-001/768, cosine)
+  notes_total: 23
+  added: 0
+  updated: 0
+  unchanged: 23
+  deleted: 1
+  chunks_added: 0
+  chunks_deleted: 2
+  embed_calls_texts: 0
+  chunks_in_collection: 85
+  seconds: 0.09
+
+### Запуск 5 (відновлення): нотатку повернуто у сховище
+$ uv run python -m kb.indexer 
+vault: D:\LLM\kb-vault
+collection: tasky_kb (gemini-embedding-001/768, cosine)
+  notes_total: 24
+  added: 1
+  updated: 0
+  unchanged: 23
+  deleted: 0
+  chunks_added: 2
+  chunks_deleted: 0
+  embed_calls_texts: 2
+  chunks_in_collection: 87
+  seconds: 1.55
+

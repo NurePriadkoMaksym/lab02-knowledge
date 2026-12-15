@@ -1,0 +1,20 @@
+
+== results\traces\trace_roles_discrepancy.json
+   actions: search_knowledge -> read_note -> finish
+   citations: 2, valid: 2, grounded in trace: 2, share valid: 1.0
+   [OK ] [[Розбіжності документації і коду]] (seen) 
+   [OK ] [[Розбіжності документації і коду]] (seen) 
+
+== results\traces\exp_B.json
+   actions: search_knowledge -> read_note -> finish
+   citations: 3, valid: 3, grounded in trace: 3, share valid: 1.0
+   [OK ] [[Канбан-дошка і статуси завдань]] (seen) 
+   [OK ] [[Перевірка прав доступу#Типові перевірки в сервісах]] (seen) 
+   [OK ] [[Ролі в команді#Ключові правила]] (seen) 
+
+== results\traces\exp_D.json
+   actions: search_knowledge -> search_knowledge -> finish
+   citations: 1, valid: 1, grounded in trace: 1, share valid: 1.0
+   [OK ] [[Канбан-дошка і статуси завдань]] (seen) 
+
+RESULT: PASS

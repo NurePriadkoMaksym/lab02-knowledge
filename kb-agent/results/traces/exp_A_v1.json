@@ -1,0 +1,31 @@
+{
+  "mode": "agent",
+  "goal": "Скільки діє токен доступу в Tasky і як зберігається refresh token?",
+  "stop_reason": "finish",
+  "steps": 2,
+  "llm_calls": 2,
+  "final_answer": "У системі Tasky токен доступу (access token) діє протягом 30 хвилин [[JWT і refresh token#Токен доступу]]. Refresh token діє 14 днів, при цьому в базі даних зберігається не сам токен, а його SHA-256 хеш [[JWT і refresh token#Refresh token і ротація]].",
+  "trace": [
+    {
+      "step": 1,
+      "action": "search_knowledge",
+      "arguments": {
+        "query": "токен доступу термін дії refresh token зберігання",
+        "tag": "security"
+      },
+      "decision_summary": "Шукаю інформацію про термін дії токенів та метод зберігання refresh token у системі Tasky.",
+      "observation": "<fragment id=\"1\" source=\"[[JWT і refresh token#Токен доступу]]\" distance=\"0.222\" tags=\"decisions,security,auth\">\nПісля входу сервер видає короткоживучий JWT access token (за конфігурацією — 30 хвилин). Клієнт додає його в заголовок `Authorization: Bearer ...`. Сервер перевіряє видавця (`Tasky.Api`), аудиторію (`Tasky.Client`), підпис симетричним ключем і строк дії з допустимим розходженням годинника 1 хвилина. Ключ підпису зберігається в конфігурації сервера і не має потрапляти в репозиторій.\n</fragment>\n<fragment id=\"2\" source=\"[[JWT і refresh token#Refresh token і ротація]]\" distance=\"0.226\" tags=\"decisions,security,auth\">\nРазом з access token видається refresh token (строк — 14 днів). У БД зберігається не сам токен, а його SHA-256 хеш (`TokenHasher`). Під час оновлення:\n1. знаходиться активний токен за хешем;\n2. старий токен відкликається (`RevokedAtUtc`) і отримує `ReplacedByTokenHash` нового;\n3. створюється новий запис `RefreshToken` з новим хешем.\n\nТака ротація дозволяє виявити повторне використання старого токена і будувати ланцюжок замін.\n</fragment>\n<fragment id=\"3\" source=\"[[JWT і refresh token#Обмеження]]\" distance=\"0.246\" tags=\"decisions,security,auth\">\nЗберігання токенів у `localStorage` робить їх доступними для JavaScript сторінки, тож важливий захист від XSS. Маршрути API — у [[REST API Tasky]].\n</fragment>\n<fragment id=\"4\" source=\"[[JWT і refresh token#Клієнтська сторона]]\" distance=\"0.253\" tags=\"decisions,security,auth\">\nTaskyWeb зберігає стан автентифікації (користувач, access і refresh token) у `localStorage`. Якщо запит повертає 401, клієнт викликає `POST /api/auth/refresh` і повторює запит з новим токеном. Паралельні запити чекають на одну спільну спробу оновлення (`refreshPromiseRef`), щоб не витратити refresh token двічі. Детальніше — [[Клієнтська частина React]].\n</fragment>",
+      "seconds": 3.21
+    },
+    {
+      "step": 2,
+      "action": "finish",
+      "arguments": {
+        "answer": "У системі Tasky токен доступу (access token) діє протягом 30 хвилин [[JWT і refresh token#Токен доступу]]. Refresh token діє 14 днів, при цьому в базі даних зберігається не сам токен, а його SHA-256 хеш [[JWT і refresh token#Refresh token і ротація]]."
+      },
+      "decision_summary": "Відповів на питання про строк дії токена доступу та спосіб зберігання refresh token на основі знайдених фрагментів.",
+      "observation": null,
+      "seconds": 6.94
+    }
+  ]
+}
